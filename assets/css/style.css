@@ -1,0 +1,97 @@
+/* ShopLab Custom Theme Styles */
+
+:root {
+    --sl-primary-dark: #0f2942;
+    --sl-primary-accent: #1d4ed8;
+    --sl-slate: #475569;
+    --sl-bg-light: #f8fafc;
+}
+
+body {
+    background-color: var(--sl-bg-light);
+    color: #1e293b;
+}
+
+.bg-primary-dark {
+    background-color: var(--sl-primary-dark) !important;
+}
+
+.text-primary-dark {
+    color: var(--sl-primary-dark) !important;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0f2942 0%, #1e3a5f 60%, #2b4c7e 100%);
+}
+
+.product-card,
+.category-card {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.product-card:hover,
+.category-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 41, 66, 0.08) !important;
+}
+
+.shadow-xs {
+    box-shadow: 0 1px 3px rgba(15, 41, 66, 0.06);
+}
+
+/* Avatar Circles */
+.avatar-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.avatar-circle.avatar-sm {
+    width: 28px;
+    height: 28px;
+    font-size: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+.avatar-circle.avatar-lg {
+    width: 68px;
+    height: 68px;
+    font-size: 1.4rem;
+}
+
+/* Admin Sidebar & Layout */
+.admin-wrapper {
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    background-color: var(--sl-primary-dark);
+}
+
+.admin-sidebar .nav-link {
+    border-radius: 0.5rem;
+    transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    opacity: 1 !important;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}

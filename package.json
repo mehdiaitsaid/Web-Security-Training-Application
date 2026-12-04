@@ -1,0 +1,15 @@
+{
+  "name": "shoplab",
+  "version": "1.0.0",
+  "description": "**ShopLab** is a native PHP and MySQL e-commerce web application designed for isolated academic web application security laboratories. It presents a standard online electronics store with customer browsing, product search, customer reviews, user profiles, and an administration dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
